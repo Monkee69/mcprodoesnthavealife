@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mcprodoesnthavea.life</title>
+    <meta
+      name="description"
+      content="i like the guy idk about u guys"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="cursor-orb" id="cursor-orb" aria-hidden="true"></div>
+    <div class="page-shell">
+      <main class="single-column">
+        <section class="form-panel panel reveal">
+          <div class="section-head">
+            <h2>how much do you hate this guy</h2>
+          </div>
+
+          <form class="feedback-form" id="feedback-form">
+            <label>
+              <span>your name</span>
+              <input type="text" name="name" placeholder="who ru" required />
+            </label>
+
+            <label>
+              <span>relationship to MCPro24</span>
+              <input type="text" name="relationship status" placeholder="lover" required />
+            </label>
+
+            <label class="wide">
+              <span>main issue</span>
+              <div class="chip-row" role="group" aria-label="feedback focus">
+                <label class="chip">
+                  <input type="radio" name="focus" value="attitude" checked />
+                  <span>his ego is fucking huge man</span>
+                </label>
+                <label class="chip">
+                  <input type="radio" name="focus" value="behavior" />
+                  <span>hes js annoying ykwim?</span>
+                </label>
+                <label class="chip">
+                  <input type="radio" name="focus" value="content" />
+                  <span>he's a twitter chud</span>
+                </label>
+                <label class="chip">
+                  <input type="radio" name="focus" value="general reputation" />
+                  <span>rep</span>
+                </label>
+              </div>
+            </label>
+
+            <label>
+              <span>hate</span>
+              <div class="range-shell">
+                <input type="range" name="rating" min="1" max="10" value="1" />
+              </div>
+            </label>
+
+            <label>
+              <span>annoyance</span>
+              <div class="range-shell">
+                <input type="range" name="energy" min="1" max="10" value="1" />
+              </div>
+            </label>
+
+            <label class="wide">
+              <span>feedback</span>
+              <textarea
+                name="message"
+                rows="6"
+                placeholder="i want to hear it all"
+                required
+              ></textarea>
+            </label>
+
+            <label class="wide toggle">
+              <input type="checkbox" name="anonymous" />
+              <span>keep this anonymous</span>
+            </label>
+
+            <div class="form-footer wide">
+              <div class="meter">
+                <div class="meter-labels">
+                  <span>rating</span>
+                  <strong id="rating-output">10 / 10</strong>
+                </div>
+                <div class="meter-bar">
+                  <span id="meter-fill"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="submit-button">
+                <span>submit</span>
+                <span class="button-glow"></span>
+              </button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

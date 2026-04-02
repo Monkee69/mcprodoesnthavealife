@@ -1,0 +1,10 @@
+{
+  "name": "mcprodoesnthavea-life",
+  "version": "1.0.0",
+  "description": "Overbuilt glassy feedback site for MCPro24",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"No automated tests configured\""
+  },
+  "private": true
+}
